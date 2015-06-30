@@ -25,3 +25,7 @@ and the laboratory research fellows :
 **Stéphane Flotron** <br /> 
 <img src="https://github.com/FOXEL-Labs/Laboratory-of-Photogrammetry/blob/master/people/space.jpg?raw=true" width="32">
 Research Fellow
+
+## Publications
+
+## Internal organisation
