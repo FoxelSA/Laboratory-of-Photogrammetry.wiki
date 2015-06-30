@@ -4,6 +4,13 @@
 Description ...
 </p>
 
+<p align="justify">
+The <a href="https://github.com/FOXEL-Labs-Photogrammetry">laboratory organisationt</a>
+gives access to the laboratory research codes and files structured in repositories.
+The <a href="https://github.com/FOXEL-Labs/Laboratory-of-Photogrammetry/wiki">wiki</a>
+gives access to laboratory presentation and publications
+</p>
+
 ## Laboratory fellows
 
 This section gives a presentation of the laboratory of photogrammetry fellows and their position.
