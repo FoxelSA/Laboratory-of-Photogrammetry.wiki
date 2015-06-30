@@ -6,7 +6,7 @@ Description ...
 
 ## Laboratory fellows
 
-This section gives a presentation of the laboratory of photogrammetry fellows starting by the laboratory direction : 
+This section gives a presentation of the laboratory of photogrammetry fellows and their positions and domain of research.
 
 <img src="https://github.com/FOXEL-Labs/Laboratory-of-Photogrammetry/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/Laboratory-of-Photogrammetry/blob/master/people/pierre-moulon.jpg?raw=true" width="160">
